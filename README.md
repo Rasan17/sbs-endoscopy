@@ -17,4 +17,4 @@ Advance a virtual endoscope along an endonasal, transorbital or transoral route.
 
 Modelling code written with Claude (Anthropic).
 
-© 2026 Ganesalingam Narenthiran. All rights reserved. See COPYRIGHT.txt. Contact: g.narenthiran@hotmail.com
+© 2026 Ganesalingam Narenthiran. All rights reserved. See COPYRIGHT.txt. Contact: g_narenthiran@hotmail.com
