@@ -1,0 +1,16 @@
+approach,depth_mm,lens,structure,nearest_mm,degrees_off_view_centre,bone_on_line_mm,percent_of_view
+transoral,82,0°,Right vertebral artery,35.7,21.7,0.0,5.1
+transoral,82,0°,Left vertebral artery,35.7,22.4,1.5,5.1
+transoral,82,0°,Cord and medulla,36.8,3.7,16.5,24.2
+transoral,82,30° up,Right vertebral artery,35.7,15.4,0.0,3.7
+transoral,82,30° up,Left vertebral artery,35.7,12.0,1.5,3.7
+transoral,82,30° up,Cord and medulla,36.9,32.8,17.4,13.9
+transoral,82,30° to patient's left,Left ICA,27.9,36.7,0.0,6.9
+transoral,82,30° to patient's left,Left vertebral artery,35.7,30.4,2.4,5.7
+transoral,82,30° to patient's left,Cord and medulla,36.8,27.2,17.1,18.7
+transoral,82,30° down,Cord and medulla,36.8,27.1,17.4,21.7
+transoral,82,30° down,Right vertebral artery,36.9,39.0,5.7,2.4
+transoral,82,30° down,Left vertebral artery,38.8,39.8,6.6,1.6
+transoral,82,30° to patient's right,Right ICA,27.1,33.7,0.0,7.7
+transoral,82,30° to patient's right,Right vertebral artery,35.7,27.2,0.0,6.1
+transoral,82,30° to patient's right,Cord and medulla,36.9,32.4,15.9,18.2

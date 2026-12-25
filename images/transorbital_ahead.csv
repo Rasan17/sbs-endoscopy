@@ -1,0 +1,47 @@
+approach,depth_mm,lens,structure,nearest_mm,degrees_off_view_centre,bone_on_line_mm,percent_of_view
+transorbital,36,0°,Right optic nerve,5.4,39.5,0.0,13.9
+transorbital,36,0°,Temporal lobe,10.1,39.7,0.0,71.0
+transorbital,36,0°,Frontal lobe,15.6,37.5,5.7,20.1
+transorbital,36,0°,Right ICA,20.5,7.8,7.5,13.7
+transorbital,36,0°,Sella: CSF (partly empty sella),33.2,14.0,8.7,2.8
+transorbital,36,0°,Pituitary (flattened),34.1,17.8,0.0,1.4
+transorbital,36,0°,Left optic nerve,37.4,17.5,4.2,3.3
+transorbital,36,0°,Left ICA,41.5,34.9,2.7,6.9
+transorbital,36,0°,Brainstem,44.6,12.5,12.6,23.6
+transorbital,36,0°,Basilar artery,48.8,4.9,14.4,2.3
+transorbital,36,30° up,Right optic nerve,8.4,39.3,0.0,4.2
+transorbital,36,30° up,Temporal lobe,8.6,39.0,0.0,91.1
+transorbital,36,30° up,Frontal lobe,14.2,39.9,0.0,57.2
+transorbital,36,30° up,Right ICA,20.5,35.5,7.5,8.1
+transorbital,36,30° up,Sella: CSF (partly empty sella),33.2,37.9,7.2,2.1
+transorbital,36,30° up,Left optic nerve,37.4,30.3,4.8,2.1
+transorbital,36,30° up,Left ICA,42.3,39.9,9.3,1.7
+transorbital,36,30° up,Brainstem,44.5,25.4,11.4,14.9
+transorbital,36,30° up,Basilar artery,48.7,25.3,14.7,1.3
+transorbital,36,30° to patient's left,Right optic nerve,3.9,39.9,0.0,31.8
+transorbital,36,30° to patient's left,Temporal lobe,10.8,39.8,0.0,44.3
+transorbital,36,30° to patient's left,Frontal lobe,14.6,29.4,4.2,38.5
+transorbital,36,30° to patient's left,Right ICA,20.5,24.8,6.3,9.9
+transorbital,36,30° to patient's left,Sella: CSF (partly empty sella),33.2,18.3,7.8,2.7
+transorbital,36,30° to patient's left,Pituitary (flattened),34.1,23.0,0.0,1.6
+transorbital,36,30° to patient's left,Left optic nerve,37.4,13.9,4.2,6.3
+transorbital,36,30° to patient's left,Left ICA,41.6,3.6,5.7,7.1
+transorbital,36,30° to patient's left,Brainstem,46.4,39.2,9.0,13.6
+transorbital,36,30° to patient's left,Basilar artery,48.9,28.2,14.7,2.3
+transorbital,36,30° down,Right optic nerve,4.9,39.9,0.0,14.3
+transorbital,36,30° down,Temporal lobe,9.2,39.7,1.5,38.8
+transorbital,36,30° down,Right ICA,20.5,25.5,6.9,13.3
+transorbital,36,30° down,Frontal lobe,21.0,39.2,3.9,0.9
+transorbital,36,30° down,Sella: CSF (partly empty sella),33.2,27.5,11.1,2.7
+transorbital,36,30° down,Pituitary (flattened),34.0,19.9,0.0,1.5
+transorbital,36,30° down,Left optic nerve,37.4,37.2,4.8,0.9
+transorbital,36,30° down,Left ICA,43.5,34.0,3.6,3.8
+transorbital,36,30° down,Brainstem,44.4,38.2,11.4,21.1
+transorbital,36,30° down,Basilar artery,48.8,33.7,14.4,2.3
+transorbital,36,30° to patient's right,Temporal lobe,8.2,38.9,0.6,89.2
+transorbital,36,30° to patient's right,Right ICA,20.5,36.5,7.2,13.9
+transorbital,36,30° to patient's right,Frontal lobe,21.1,39.3,0.0,1.6
+transorbital,36,30° to patient's right,Sella: CSF (partly empty sella),33.6,39.8,7.5,0.5
+transorbital,36,30° to patient's right,Pituitary (flattened),35.5,38.8,0.0,0.2
+transorbital,36,30° to patient's right,Brainstem,44.4,21.4,11.7,21.7
+transorbital,36,30° to patient's right,Basilar artery,48.8,33.5,14.1,2.3

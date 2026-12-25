@@ -1,0 +1,8 @@
+© 2026 Ganesalingam Narenthiran. All rights reserved.
+
+This covers the Skull Base Endoscopic Views viewer, its text and figures.
+Please ask before copying, adapting or redistributing it: g.narenthiran@hotmail.com
+
+The scans are 3D Slicer sample data (CTBrain, MRBrainT1/T2, DZ-CBCT, DZ-MR) and belong to their own providers.
+
+For education only. Not for clinical purposes. Not validated.
